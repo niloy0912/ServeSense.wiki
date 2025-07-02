@@ -29,6 +29,52 @@ With this software, users can:
 * View staff profiles, assign tasks, and keep an eye on attendance.
 * Get alerts when ingredients are running low, about to expire, or need to be restocked.
 
+**1.4 Product Scope**
+The Restaurant Management Dashboard is a web-based software system aimed at streamlining key restaurant activities. It centralizes management of reservations, orders, tables, menus, staff, and sales analytics into a unified system. By enabling real-time data visualization and intuitive controls, the system will empower restaurant managers to make quick, informed decisions and optimize workflows. The key business goals are:
+* Improved efficiency
+* Reduced manual errors
+* Better customer experience
+* Higher profit margins via data-driven decisions
+
+**1.5 Risk Definitions**
+Risks involved in this system include:
+* System Failure Risk: Dashboard may become inaccessible during peak hours if scalability isn’t properly implemented.
+* Data Breach Risk: Customer or financial data could be exposed without robust access control and encryption.
+* Connectivity Risk: As a web-based system, real-time updates are dependent on reliable internet connectivity.
+* User Adoption Risk: Staff may struggle to use the system if it's not intuitive.
+* Third-party Service Failure: API or integration services like SMS/email may be unreliable or unavailable.
+* Inaccurate Reporting: Bugs in analytics modules may result in false business insights.
+
+
+## Overall Description
+
+**2.1 Product Perspective**
+The dashboard is a new standalone system but can integrate with existing POS systems or third-party services like SMS/email providers. It operates in a client-server environment with a web frontend (HTML,CSS) and a backend (Django) interfacing with a relational database (MySQL).
+
+**2.2 Product Functions**
+The main features of the system include:
+* Sales Monitoring
+* Reservation Handling
+* Real-Time Table Layout
+* Order Progress Tracking
+* Menu Management
+* Analytics Reporting
+* Staff Role & Shift Management
+* Inventory Tracking & Alerts
+
+Each module is interconnected to reflect real-time changes across the system.
+
+**2.3 User Classes and Characteristics**
+
+| User Class       | Description |
+|------------------|-------------|
+| **Owner/Manager** | Full access; needs operational and financial insights |
+| **Chef/Kitchen Staff** | Access to live order view only |
+| **Waiters/Service Staff** | Access to tables and order input |
+| **Admin/Support** | Full system access and configuration |
+
+
+
 ## Overall Description
 
 **2.4 Operating Environment**
