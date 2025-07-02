@@ -1,8 +1,59 @@
 # Project Title: Restaurant Dashboard Features (Owner/Manager View)
 _NOTE: SRS DOC IS NOT COMPLETE_
 
+## Introduction
+
+**1.1 Purpose:**
+
+This project's purpose is to build a reliable and efficient software system that helps restaurant owners and managers handle the daily tasks . It will keep track of sales accurately, simplify managing reservations with real-time updates on table availability, and provide live updates on orders. The system will also provide the facilities  to update the menu, manage staff's schedules and roles, and keep an eye on inventory to avoid running out of stock. By bringing all these features together, the software will make running a restaurant easier, help managers make smarter decisions, and create a better experience for customers.
+
+**1.2 Intended Audience:**
+
+1. Restaurant Owner
+2. Restaurant Managers
+3.Stuff members
+4. Business Analysts
+5. IT and Support Teams
+
+**1.3 Intended Use**
+
+The Restaurant Management Dashboard is designed to make running a restaurant easier and more organized. It brings all the important tasks into one simple system, so restaurant owners, managers, and staff can focus more on serving customers and less on paperwork or confusion.
+
+With this software, users can:
+* Keep track of how much the restaurant is earning every day, week, or month.
+* Manage reservations easily; see who’s coming, update bookings, or cancel if needed.
+* Check the current status of tables; know which ones are free, reserved, or occupied in real-time.
+* Follow customer orders as they move from the kitchen to the table or for delivery.
+* Update the menu anytime; add new dishes, change prices, or highlight best-sellers.
+* See reports and charts that show what’s selling well and when the restaurant is busiest.
+* View staff profiles, assign tasks, and keep an eye on attendance.
+* Get alerts when ingredients are running low, about to expire, or need to be restocked.
+
+## Overall Description
+
+**2.4 Operating Environment**
+
+The Restaurant Management Dashboard will run on desktop computers, laptops, and tablets. It will support common operating systems like Windows 10+, macOS, and latest Linux distributions.
+The system is web-based and works best on contemporary browsers such as Google Chrome, Firefox, Edge, or Safari. An internet connection is required for cloud syncing and real-time updating.
+The backend will run on a standard server using technologies like Node.js or Django with a database like MySQL or PostgreSQL. The front end will be responsive and built using the latest web frameworks like React.
+
+**2.5 Design and Implementation Constraints**
+
+The system must be web-based and responsive, ensuring smooth use across desktops, laptops, and tablets.
+It must support commonly used web browsers (Chrome, Firefox, Edge, Safari).
+Internet connectivity is required for real-time features like order updates, reservations, and inventory syncing.
+The system must use a relational database (e.g., MySQL or PostgreSQL) for structured data management.
+Security must be maintained for user authentication, staff data, and financial information.
+The design should remain user-friendly and accessible to both technical and non-technical users.
+Integration with third-party services (like email or SMS notifications) may be limited based on budget or API availability.
+
+
+
+
 ## 3. Specific Requirements
-### 3.1.1 Header Summary Cards
+### 3.1 Functional Requirements
+
+#### 3.1.1 Header Summary Cards
 
 **3.1.1.1 Display Total Sales (Today, This Week)**
 
@@ -58,7 +109,7 @@ Failure
 
 * Counter may freeze or display zero if the backend is down.
 
-### 3.1.2 Live Table Status
+#### 3.1.2 Live Table Status
 
 **3.1.2.1 Real-Time Visual Layout of Tables (Occupied, Reserved, Free)**
 
@@ -82,7 +133,7 @@ Failure
 
 * Capacity/time data is missing or not syncing properly.
 
-### 3.1.3 Reservations Overview
+#### 3.1.3 Reservations Overview
 
 **3.1.3.1 Display Upcoming Reservations with Time and Customer Name**
 
@@ -110,7 +161,7 @@ Failure
 
 * Failed action displays an error message with retry options.
 
-### 3.1.4 Order Tracking
+#### 3.1.4 Order Tracking
 **3.1.4.1 Live Kitchen Order Queue by Table/Delivery**
 
 As a manager, I want to view live kitchen orders by table or delivery to monitor order flow.
@@ -137,7 +188,7 @@ Failure
 
 * Status doesn't update due to API issues or backend failure.
 
-### 3.1.5 Menu Management
+#### 3.1.5 Menu Management
 
 **3.1.5.1 Add/Edit/Delete Food Items**
 
@@ -175,7 +226,7 @@ Failure
 
 * If analytics fail, the section shows "Data Not Available".
 
-### 3.1.6 Sales & Analytics
+#### 3.1.6 Sales & Analytics
 
 **3.1.6.1 Generate Sales Reports (Daily/Weekly/Monthly)**
 
@@ -213,7 +264,7 @@ Failure
 
 * Heatmaps don't render due to missing data or visualization error.
 
-### 3.1.7 Staff Management
+#### 3.1.7 Staff Management
 
 **3.1.7.1 View Current On-Duty Staff**
 
@@ -251,7 +302,7 @@ Failure
 
 * Attendance data unavailable due to sync issues.
 
-### 3.1.8 Inventory Alerts
+#### 3.1.8 Inventory Alerts
 
 **3.1.8.1 Low Stock Warnings**
 
@@ -287,3 +338,34 @@ Success
 Failure
 
 * History may be incomplete if logs are missing.
+
+### 3.2 Non-Functional Requirements
+
+**3.2.1 Performance**
+
+Restaurant Management Dashboard must offer high performance with real-time responsiveness. Chief performance requirements are:
+* Real-Time Updates: The table status, order progress, and reservations must update in real-time without page refresh.
+* Fast Load Time: All the pages and dashboard components should load within 2–3 seconds in regular internet conditions.
+* Responsive Design: The system must perform effectively across different devices and screen sizes, e.g., desktops, laptops, and tablets.
+* Concurrent Users: The system should accommodate several users (waiters, managers, kitchen personnel) working at the same time without delay or lag.
+
+**3.2.2 Security**
+
+The system will incorporate strong security measures to protect sensitive data and manage user access. Some of the key security measures are:
+* Access Control: Role-based access control will be used such that users (for example, admin, manager, waiter, chef) will be allowed access only to the functionalities relevant to their role.
+* User Authentication: Safe login using username and password; multi-factor authentication (MFA) support optionally if required.
+* Data Privacy: Customer's and financial data, such as customer information and sales history, will be stored securely and kept away from unauthorized users.
+* Session Management: Automatically logging out after a period of inactivity to prevent unauthorized use.
+* Data Transmission: Data transmission between client and server will be encrypted using HTTPS.
+
+**3.2.3 Usability**
+
+The system will be designed with a simple and intuitive user interface to ensure ease of use for all users, especially restaurant managers and owners who may not have technical backgrounds.
+* User-Friendly Design: Clear navigation, clean layout, and consistent design across all pages to reduce confusion.
+* Dashboard Overview: A central dashboard will provide a quick summary of key metrics like sales, reservations, and orders.
+* Minimal Training Required: The system should be easy to learn and operate with little to no training.
+* Responsive Interface: UI will adjust smoothly across different devices and screen sizes.
+* Quick Actions: Common tasks like editing the menu, checking reservations, or viewing table status will be accessible in a few clicks.
+
+
+
