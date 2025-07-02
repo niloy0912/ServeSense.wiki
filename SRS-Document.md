@@ -30,6 +30,7 @@ With this software, users can:
 * Get alerts when ingredients are running low, about to expire, or need to be restocked.
 
 **1.4 Product Scope**
+
 The Restaurant Management Dashboard is a web-based software system aimed at streamlining key restaurant activities. It centralizes management of reservations, orders, tables, menus, staff, and sales analytics into a unified system. By enabling real-time data visualization and intuitive controls, the system will empower restaurant managers to make quick, informed decisions and optimize workflows. The key business goals are:
 * Improved efficiency
 * Reduced manual errors
@@ -37,6 +38,7 @@ The Restaurant Management Dashboard is a web-based software system aimed at stre
 * Higher profit margins via data-driven decisions
 
 **1.5 Risk Definitions**
+
 Risks involved in this system include:
 * System Failure Risk: Dashboard may become inaccessible during peak hours if scalability isn’t properly implemented.
 * Data Breach Risk: Customer or financial data could be exposed without robust access control and encryption.
@@ -49,9 +51,11 @@ Risks involved in this system include:
 ## Overall Description
 
 **2.1 Product Perspective**
+
 The dashboard is a new standalone system but can integrate with existing POS systems or third-party services like SMS/email providers. It operates in a client-server environment with a web frontend (HTML,CSS) and a backend (Django) interfacing with a relational database (MySQL).
 
 **2.2 Product Functions**
+
 The main features of the system include:
 * Sales Monitoring
 * Reservation Handling
