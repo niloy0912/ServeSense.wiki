@@ -52,7 +52,7 @@ Risks involved in this system include:
 
 **2.1 Product Perspective**
 
-The dashboard is a new standalone system but can integrate with existing POS systems or third-party services like SMS/email providers. It operates in a client-server environment with a web frontend (HTML,CSS) and a backend (Django) interfacing with a relational database (MySQL).
+The dashboard is a new standalone system but can integrate with existing POS systems or third-party services like SMS/email providers. It operates in a client-server environment with a web frontend (HTML, CSS, JavaScript) and a backend (Django) interfacing with a relational database (MySQL).
 
 **2.2 Product Functions**
 
