@@ -417,5 +417,23 @@ The system will be designed with a simple and intuitive user interface to ensure
 * Responsive Interface: UI will adjust smoothly across different devices and screen sizes.
 * Quick Actions: Common tasks like editing the menu, checking reservations, or viewing table status will be accessible in a few clicks.
 
+**3.2.4 Availability (System Uptime Expectations)**
 
+- 99.5% monthly uptime  
+- Maintenance announcements 24 hrs prior  
+- Critical operations should degrade gracefully if offline  
+
+**3.2.5 Compatibility**
+
+- Chrome (v100+), Firefox (v90+), Safari (v14+), Edge (v90+)  
+- Windows, macOS, and Linux support  
+- Tablet-friendly layout  
+
+**3.2.6 Maintainability and Support**
+
+- Modular codebase with proper documentation  
+- REST API for frontend/backend communication  
+- Version-controlled source (e.g., Git)  
+- Error logs and audit trails  
+- Ticket-based support system  
 
