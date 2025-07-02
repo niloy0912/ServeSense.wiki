@@ -2,6 +2,8 @@
 ## 3. Specific Requirements
 ### 3.1.1 Header Summary Cards
 
+_NOTE: SRS DOC IS NOT COMPLETE_
+
 **3.1.1.1 Display Total Sales (Today, This Week)**
 
 As a restaurant owner/manager, I want to see the total sales for today and this week so that I can monitor financial performance at a glance.
