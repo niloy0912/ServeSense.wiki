@@ -77,9 +77,7 @@ Each module is interconnected to reflect real-time changes across the system.
 | **Waiters/Service Staff** | Access to tables and order input |
 | **Admin/Support** | Full system access and configuration |
 
-
-
-## Overall Description
+---
 
 **2.4 Operating Environment**
 
