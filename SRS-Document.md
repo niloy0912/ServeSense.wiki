@@ -1,7 +1,7 @@
 # Project Title: Restaurant Dashboard Features (Owner/Manager View)
 _NOTE: SRS DOC IS NOT COMPLETE_
 
-## 1. Introduction
+## Introduction
 
 **1.1 Purpose:**
 
@@ -29,7 +29,7 @@ With this software, users can:
 * View staff profiles, assign tasks, and keep an eye on attendance.
 * Get alerts when ingredients are running low, about to expire, or need to be restocked.
 
-## 2. Overall Description
+## Overall Description
 
 **2.4 Operating Environment**
 
@@ -50,7 +50,7 @@ Integration with third-party services (like email or SMS notifications) may be l
 
 
 
-## 3. Specific Requirements
+## Specific Requirements
 ### 3.1 Functional Requirements
 
 #### 3.1.1 Header Summary Cards
