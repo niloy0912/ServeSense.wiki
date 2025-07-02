@@ -114,6 +114,7 @@ Failure
 **3.1.2.1 Real-Time Visual Layout of Tables (Occupied, Reserved, Free)**
 
 As a manager, I want to see a live layout of the tables so I can monitor which ones are occupied, reserved, or free.
+
 Success
 
 * Status updates without needing a page refresh.
@@ -125,6 +126,7 @@ Failure
 **3.1.2.2 Show Table Capacity and Estimated Time Left**
 
 As a manager, I want to view each table's seating capacity and remaining time for ongoing reservations.
+
 Success
 
 * Hovering over tables reveals capacity and estimated time left.
