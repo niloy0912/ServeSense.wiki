@@ -1,5 +1,4 @@
 # Project Title: Restaurant Dashboard Features (Owner/Manager View)
-_NOTE: SRS DOC IS NOT COMPLETE_
 
 ## Introduction
 
