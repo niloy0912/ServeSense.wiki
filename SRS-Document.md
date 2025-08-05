@@ -10,7 +10,7 @@ This project's purpose is to build a reliable and efficient software system that
 
 1. Restaurant Owner
 2. Restaurant Managers
-3.Stuff members
+3. Stuff members
 4. Business Analysts
 5. IT and Support Teams
 
@@ -98,6 +98,7 @@ Integration with third-party services (like email or SMS notifications) may be l
 
 
 ## Specific Requirements
+
 ### 3.1 Functional Requirements
 
 #### 3.1.1 Header Summary Cards
@@ -166,6 +167,7 @@ Success
 
 * Status updates without needing a page refresh.
 * Each table displays real-time status via color indicators.
+
 Failure
 
 * Table map doesn't load or shows outdated data if connection fails.
