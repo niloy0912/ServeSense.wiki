@@ -12,3 +12,7 @@
 # Class Diagram
 
 <img width="1700" height="900" alt="Class_Diagram" src="https://github.com/user-attachments/assets/cb561b36-4cd2-4bac-babd-a461a6be9577" />
+
+# DataBase Schema
+
+[dB_Schema.drawio.pdf](https://github.com/user-attachments/files/21602265/dB_Schema.drawio.pdf)
