@@ -1,5 +1,3 @@
-# Documentation Tools
-
 For the ServeSense project, we chose **Sphinx** as our primary tool for generating and managing documentation.
 
 Sphinx is a powerful and widely-used documentation generator that is the de facto standard for the Python ecosystem. It works by reading specially formatted docstrings directly from the project's source code and converting them into a complete, cross-referenced, and professional-looking documentation website.
